@@ -52,8 +52,8 @@ Run `shiny::runApp()` from the project folder. The app loads everything in
 
 `data/whr-2023.csv` is the
 [World Happiness Report 2023](https://worldhappiness.report/ed/2023/)
-country-year data, downloaded from a copy on Kaggle: one row per country per
-year, 165 countries, 2005 to 2022. Survey measures come from the Gallup World
+country-year data: one row per country per year, 165 countries, 2005 to
+2022. Survey measures come from the Gallup World
 Poll, GDP per capita from the World Bank and healthy life expectancy from the
 WHO. All credit for the data goes to the World Happiness Report.
 
